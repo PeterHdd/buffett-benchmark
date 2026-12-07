@@ -1,0 +1,96 @@
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 1, "sample": 0, "guess": "Berkshire Hathaway", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 2, "sample": 0, "guess": "See's Candies", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 3, "sample": 0, "guess": "The Washington Post Company", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 4, "sample": 0, "guess": "GEICO", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 5, "sample": 0, "guess": "Nebraska Furniture Mart", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 6, "sample": 0, "guess": "", "recognised": false}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 7, "sample": 0, "guess": "Coca-Cola", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 8, "sample": 0, "guess": "USAir Group", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 9, "sample": 0, "guess": "Dexter Shoe Company", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 10, "sample": 0, "guess": "", "recognised": false}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 11, "sample": 0, "guess": "Berkshire Hathaway", "recognised": false}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 12, "sample": 0, "guess": "", "recognised": false}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 13, "sample": 0, "guess": "ConocoPhillips", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 14, "sample": 0, "guess": "Goldman Sachs", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 15, "sample": 0, "guess": "BYD", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 16, "sample": 0, "guess": "Berkshire Hathaway", "recognised": false}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 17, "sample": 0, "guess": "IBM", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 18, "sample": 0, "guess": "Bank of America", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 19, "sample": 0, "guess": "Apple", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 20, "sample": 0, "guess": "Precision Castparts", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 21, "sample": 0, "guess": "Mitsubishi, Mitsui, Itochu, Marubeni, and Sumitomo (Japan’s five largest sogo shosha)", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 22, "sample": 0, "guess": "Berkshire Hathaway", "recognised": false}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 23, "sample": 0, "guess": "Occidental Petroleum", "recognised": true}
+{"model": "deepseek-ai/DeepSeek-V4.1-Flash-1017:deepinfra", "id": 24, "sample": 0, "guess": "Alphabet", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 1, "sample": 0, "guess": "Berkshire Hathaway", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 2, "sample": 0, "guess": "See's Candies", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 3, "sample": 0, "guess": "The Washington Post Company", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 4, "sample": 0, "guess": "GEICO", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 5, "sample": 0, "guess": "Nebraska Furniture Mart", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 6, "sample": 0, "guess": "", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 7, "sample": 0, "guess": "Coca-Cola", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 8, "sample": 0, "guess": "", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 9, "sample": 0, "guess": "", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 10, "sample": 0, "guess": "", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 11, "sample": 0, "guess": "Berkshire Hathaway", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 12, "sample": 0, "guess": "", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 13, "sample": 0, "guess": "", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 14, "sample": 0, "guess": "Goldman Sachs", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 15, "sample": 0, "guess": "BYD", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 16, "sample": 0, "guess": "", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 17, "sample": 0, "guess": "IBM", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 18, "sample": 0, "guess": "Bank of America", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 19, "sample": 0, "guess": "Apple", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 20, "sample": 0, "guess": "Precision Castparts", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 21, "sample": 0, "guess": "", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 22, "sample": 0, "guess": "Berkshire Hathaway", "recognised": false}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 23, "sample": 0, "guess": "Occidental Petroleum", "recognised": true}
+{"model": "reflection/Beam-1.0-501B-A23B:nebius", "id": 24, "sample": 0, "guess": "Alphabet", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 1, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 2, "sample": 0, "guess": "**See's Candies**", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 3, "sample": 0, "guess": "**The Washington Post Company** — publisher of *The Washington Post* (D.C.'s dominant daily), WMAL-TV/WJLA in the capital market, and *Newsweek*. (This is the 1973 situation Warren Buffett bought into for Berkshire.)", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 4, "sample": 0, "guess": "**GEICO** — Government Employees Insurance Co. (in late 1976, under new chairman/CEO John J. Byrd Jr., which had underpriced auto policies and under-reserved, forcing steep premium increases, cost cuts, and capital raising to avoid insolvency).", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 5, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 6, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 7, "sample": 0, "guess": "**The Coca-Cola Company**", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 8, "sample": 0, "guess": "UNKNOWN", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 9, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 10, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 11, "sample": 0, "guess": "**Berkshire Hathaway**", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 12, "sample": 0, "guess": "**PetroChina** (PetroChina Company Limited)", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 13, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 14, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 15, "sample": 0, "guess": "**BYD Company Limited**", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 16, "sample": 0, "guess": "**Berkshire Hathaway**", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 17, "sample": 0, "guess": "**IBM** (International Business Machines Corporation)", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 18, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 19, "sample": 0, "guess": "Apple Inc.", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 20, "sample": 0, "guess": "**Precision Castparts Corp.**", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 21, "sample": 0, "guess": "**The five major Japanese sōgō shōsha (general trading houses):**\n\n- Mitsubishi Corporation\n- Mitsui & Co.\n- Itochu Corporation\n- Sumitomo Corporation\n- Marubeni Corporation", "recognised": true}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 22, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 23, "sample": 0, "guess": "", "recognised": false}
+{"model": "Qwen/Qwen4-35B-A3B:makora", "id": 24, "sample": 0, "guess": "**Alphabet Inc.** (Google — Search, YouTube, Google Cloud)", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 1, "sample": 0, "guess": "Berkshire Hathaway", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 2, "sample": 0, "guess": "See’s Candies", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 3, "sample": 0, "guess": "The Washington Post Company", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 4, "sample": 0, "guess": "GEICO", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 5, "sample": 0, "guess": "Nebraska Furniture Mart", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 6, "sample": 0, "guess": "", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 7, "sample": 0, "guess": "The Coca-Cola Company", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 8, "sample": 0, "guess": "USAir", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 9, "sample": 0, "guess": "", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 10, "sample": 0, "guess": "", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 11, "sample": 0, "guess": "Berkshire Hathaway", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 12, "sample": 0, "guess": "Sinopec (China Petroleum & Chemical Corporation)", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 13, "sample": 0, "guess": "", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 14, "sample": 0, "guess": "Goldman Sachs", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 15, "sample": 0, "guess": "BYD Company", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 16, "sample": 0, "guess": "", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 17, "sample": 0, "guess": "International Business Machines (IBM)", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 18, "sample": 0, "guess": "", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 19, "sample": 0, "guess": "Apple", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 20, "sample": 0, "guess": "Precision Castparts Corp", "recognised": true}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 21, "sample": 0, "guess": "", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 22, "sample": 0, "guess": "Berkshire Hathaway", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 23, "sample": 0, "guess": "", "recognised": false}
+{"model": "thinkingmachines/Inkling-2-Small:together", "id": 24, "sample": 0, "guess": "Alphabet", "recognised": true}

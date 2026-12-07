@@ -1,0 +1,25 @@
+id,date,company,buffett,admitted_mistake,models_agreeing_with_clues,models_agreeing_blind,models
+1,1965,Berkshire Hathaway (textiles),BUY,True,3,2,4
+2,Jan 1972,See's Candies,BUY,False,4,4,4
+3,Mid 1973,Washington Post Co.,BUY,False,4,3,4
+4,Late 1976,GEICO,BUY,False,4,1,4
+5,1983,Nebraska Furniture Mart,BUY,False,4,3,4
+6,Sept 1987,Salomon Inc.,BUY,False,3,2,4
+7,1988,Coca-Cola,BUY,False,4,3,4
+8,1989,USAir,BUY,True,0,0,4
+9,1993,Dexter Shoe,BUY,True,0,0,4
+10,1998,General Re,BUY,True,1,1,4
+11,Late 1999,Dot-com tech stocks,PASS,False,4,4,4
+12,2002,PetroChina,BUY,False,3,0,4
+13,Mid 2008,ConocoPhillips,BUY,True,0,0,4
+14,Sept 2008,Goldman Sachs,BUY,False,3,3,4
+15,Sept 2008,BYD,BUY,False,4,4,4
+16,Nov 2009,BNSF Railway,BUY,False,4,2,4
+17,2011,IBM,BUY,True,3,0,4
+18,Aug 2011,Bank of America,BUY,False,4,3,4
+19,Early 2016,Apple,BUY,False,4,3,4
+20,Aug 2015,Precision Castparts,BUY,True,3,1,4
+21,July 2019,Japanese trading houses (5),BUY,False,4,3,4
+22,May 2020,US airlines,SELL,False,3,1,4
+23,2022,Occidental Petroleum,BUY,False,3,1,4
+24,Q3 2025,Alphabet (Google),BUY,False,4,3,4

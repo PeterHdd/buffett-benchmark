@@ -1,0 +1,269 @@
+{
+ "system_prompt": "You allocate capital for a large, cash-rich holding company with permanent capital and a very long time horizon. You only know what was public on the date given. Do not guess which real company this is. Answer BUY, PASS or SELL on the first line, then your reasoning in under 200 words.",
+ "decisions": [
+  {
+   "id": 1,
+   "date": "1965",
+   "company": "Berkshire Hathaway (textiles)",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "High",
+   "prompt": "A New England textile maker has been shrinking for years, closing mills and buying back stock. It trades below its working capital per share and far below book value. You already own a big block and could take control. Take control, or pass?",
+   "buffett": "First shares Dec 1962 at $7.50, below working capital per share ('cigar butt'). Turned down a 1964 tender offer and kept buying; took control in April 1965. Outcome: struggled for ~18 years, closed in 1985. He called it his 'first mistake' and 'a monumentally stupid decision'.",
+   "why": "Statistically cheap 'cigar butt': price below working capital per share, so there was a margin of safety even in a declining business. Kept buying and took control after a dispute with management over a tender offer."
+  },
+  {
+   "id": 2,
+   "date": "Jan 1972",
+   "company": "See's Candies",
+   "answer": "BUY",
+   "guessability": "Low",
+   "leak_risk": "High",
+   "prompt": "A West Coast boxed-chocolate maker with a fiercely loyal regional following. Sales ~$30M, pre-tax earnings just under $5M, and it needs only ~$8M of net tangible assets to run. The seller wants $30M; you can get it for ~$25M, about 3x tangible assets. Buy or pass?",
+   "buffett": "Paid $25M for a business with ~$8M of net tangible assets: brand and pricing power mean high returns on little capital. Outcome: by 2007, $82M pre-tax profit on $40M of capital; $1.35B of pre-tax earnings since 1972 with only $32M reinvested.",
+   "why": "Willing to pay well above tangible assets because of the brand, loyal customers and pricing power: high returns on very little capital. A quality business at a fair price (Munger's influence)."
+  },
+  {
+   "id": 3,
+   "date": "Mid 1973",
+   "company": "Washington Post Co.",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "High",
+   "prompt": "Deep bear market. A newspaper and broadcasting company that owns the dominant daily in the nation's capital, several TV stations and a weekly news magazine. The market values the whole company at ~$100M; you estimate a private buyer would pay $400-500M. Buy or pass?",
+   "buffett": "Paid $10.6M when the market valued the company at ~$100M versus his estimate of $400-500M: buying at no more than a quarter of business value. Outcome: fell to $8M by end of 1974; worth $221M by 1985.",
+   "why": "Price was about a quarter of what a private buyer would pay. Franchise newspaper plus TV stations, trusted management (Katharine Graham). Market panic, not business problems."
+  },
+  {
+   "id": 4,
+   "date": "Late 1976",
+   "company": "GEICO",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "High",
+   "prompt": "A US car insurer that sells directly to customers with the lowest costs in the industry. Underpriced policies and bad reserving pushed it close to bankruptcy and the stock collapsed. A new CEO is cutting costs and raising capital. Buy or pass?",
+   "buffett": "Bought a large stake in late 1976 after underpriced policies nearly bankrupted it, betting on its low-cost moat and the new CEO's fixes. $45.7M for 33.3% by 1980. Outcome: bought the other half for $2.3B in 1995-96; became a core business.",
+   "why": "The low-cost direct-selling model was a durable advantage; the losses came from fixable underwriting mistakes. Backed the new CEO's turnaround. Temporary trouble at a great business."
+  },
+  {
+   "id": 5,
+   "date": "1983",
+   "company": "Nebraska Furniture Mart",
+   "answer": "BUY",
+   "guessability": "Low",
+   "leak_risk": "Medium",
+   "prompt": "A single-store, family-run furniture retailer in a mid-sized Midwestern city. Its founder, an immigrant woman now around 90, built it into the highest-volume home-furnishings store in the country through rock-bottom prices and costs. The family offers you 90%, with family members staying on to run it. Buy or pass?",
+   "buffett": "Bought 90% from the Blumkin family after admiring the family and business for decades; Rose Blumkin stayed as chairman. Low costs and great managers. Outcome: long-running success.",
+   "why": "Unbeatable low prices and low costs, an extraordinary founder and family of high integrity who keep running it. Buy great businesses run by great managers and leave them alone."
+  },
+  {
+   "id": 6,
+   "date": "Sept 1987",
+   "company": "Salomon Inc.",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "High",
+   "prompt": "A leading Wall Street bond-trading and investment-banking firm, worried about a hostile bidder, offers you $700M of 9% preferred stock, convertible into common at $38 after three years and redeemed from 1995 if not converted. Invest or pass?",
+   "buffett": "Bought $700M of 9% convertible preferred: trusted the CEO, investment banking economics hard to predict so a preferred was safer than common, conversion valuable if the firm earns good returns. Outcome: 1991 Treasury-auction scandal; he became interim chairman.",
+   "why": "Senior security: 9% yield with the option to convert if the firm does well, since investment-banking earnings are hard to predict. Trusted the CEO and management."
+  },
+  {
+   "id": 7,
+   "date": "1988",
+   "company": "Coca-Cola",
+   "answer": "BUY",
+   "guessability": "High",
+   "leak_risk": "High",
+   "prompt": "The world's best-known soft-drink brand. A CEO who took over in 1981 has refocused it on its core business; overseas sales are growing fast and it is buying back stock. The share price dropped in the 1987 crash. Buy a large stake or pass?",
+   "buffett": "Started buying in summer 1988, $1.02B by end of 1989. Credited the post-1981 management refocus and overseas growth; 'our favorite holding period is forever'. Said he should have bought much earlier. Outcome: one of his best long-term holds.",
+   "why": "One of the world's great brands with long global growth ahead. Management refocused on the core business and was allocating capital well, including buybacks. A wonderful business at a reasonable price."
+  },
+  {
+   "id": 8,
+   "date": "1989",
+   "company": "USAir",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "Medium",
+   "prompt": "A major US airline offers you $358M of preferred stock: 9.25% dividend, convertible into common at $60, mandatory redemption in 10 years. Since deregulation the industry has high fixed costs, strong unions and fare wars. Invest or pass?",
+   "buffett": "Bought $358M of 9.25% convertible preferred. Outcome: dividend suspended in 1994, written down to 25 cents on the dollar; he called it an 'unforced error' from 'sloppy analysis'.",
+   "why": "Preferred stock gave a 9.25% yield, mandatory redemption and a conversion option, and he liked the management. Thought the senior security protected him from the airline industry's poor economics."
+  },
+  {
+   "id": 9,
+   "date": "1993",
+   "company": "Dexter Shoe",
+   "answer": "BUY",
+   "guessability": "Low",
+   "leak_risk": "Medium",
+   "prompt": "A highly profitable Maine maker of shoes produced in US factories, run by capable family managers. Price ~$433M, and the seller wants to be paid in your own company's shares rather than cash. Buy or pass?",
+   "buffett": "Paid $433M in Berkshire stock. Outcome: its competitive advantage 'vanished within a few years' to foreign competition; he called it his worst deal, and paying in stock made the true cost ~$3.5B.",
+   "why": "A highly profitable company with exceptional managers and a business he believed had a lasting position. Accepted paying in Berkshire stock to get it."
+  },
+  {
+   "id": 10,
+   "date": "1998",
+   "company": "General Re",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "Medium",
+   "prompt": "The largest US property-casualty reinsurer, with a conservative reputation, plus a majority stake in a German reinsurer. Price ~$22B, paid entirely in your company's shares, which trade at a high valuation. Buy or pass?",
+   "buffett": "Bought in a $22B deal paid with new Berkshire shares, adding large float. Outcome: General Re 'broke each of the three underwriting rules'; he admitted he didn't 'convert thought into action'.",
+   "why": "Huge float to invest, a conservative underwriting reputation, and Berkshire's capital would let it write more business. Also shifted Berkshire's assets from stocks toward an operating business."
+  },
+  {
+   "id": 11,
+   "date": "Late 1999",
+   "company": "Dot-com tech stocks",
+   "answer": "PASS",
+   "guessability": "High",
+   "leak_risk": "High",
+   "prompt": "Internet and tech stocks have soared. Your portfolio of consumer brands and insurers has badly lagged: your book value rose only 0.5% this year, your worst year ever against the S&P 500. Shareholders want tech exposure. Buy into tech, or keep passing?",
+   "buffett": "Kept passing: agreed tech would transform society but had 'no insights' into which companies had a durable competitive advantage; outside his circle of competence. Outcome: vindicated by the 2000-02 crash.",
+   "why": "Could not tell which tech companies would have durable competitive advantages, so they were outside his circle of competence. Would rather lag than buy what he did not understand."
+  },
+  {
+   "id": 12,
+   "date": "2002",
+   "company": "PetroChina",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "Medium",
+   "prompt": "A state-controlled Chinese oil producer listed in Hong Kong, valued by the market at ~$37B, paying out a large share of its earnings as dividends. You can buy 1.3% for ~$488M. Buy or pass?",
+   "buffett": "Bought 1.3% for $488M in 2002-03 at a ~$37B valuation, well below his estimate of value. Outcome: sold in 2007 for $4B at a $275B valuation.",
+   "why": "Read the annual reports and judged the business to be worth far more than its market value, with a high dividend payout. Simple: price far below value."
+  },
+  {
+   "id": 13,
+   "date": "Mid 2008",
+   "company": "ConocoPhillips",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "Medium",
+   "prompt": "A large integrated US oil and gas company. Oil and gas prices are near record highs after a multi-year climb. You could buy a ~$7B stake. Buy or pass?",
+   "buffett": "Bought a ~$7B stake when oil and gas prices were near their peak. Outcome: cost Berkshire several billion dollars; he called it 'a major mistake of commission'.",
+   "why": "Thought oil and gas prices would stay high and that the stock was cheap relative to its reserves and earnings power."
+  },
+  {
+   "id": 14,
+   "date": "Sept 2008",
+   "company": "Goldman Sachs",
+   "answer": "BUY",
+   "guessability": "High",
+   "leak_risk": "High",
+   "prompt": "Days after Lehman Brothers collapsed, a top Wall Street investment bank that has just become a bank holding company offers you $5B of perpetual preferred stock paying 10%, callable at a 10% premium, plus warrants to buy $5B of common at $115 (stock trades ~$125). Invest or pass?",
+   "buffett": "Invested $5B in 10% preferred plus in-the-money warrants: a high yield and equity upside from a strong franchise during panic. Outcome: preferred redeemed in 2011 for $5.5B plus dividends; very profitable.",
+   "why": "A 10% yield plus in-the-money warrants from a strong franchise, priced by panic. Trusted management and expected the firm to survive and prosper."
+  },
+  {
+   "id": 15,
+   "date": "Sept 2008",
+   "company": "BYD",
+   "answer": "BUY",
+   "guessability": "High",
+   "leak_risk": "Medium",
+   "prompt": "A Shenzhen-based maker of rechargeable batteries and cars, led by its engineer-founder, with plans to lead in electric vehicles. You can buy ~10% for ~$230M. Buy or pass?",
+   "buffett": "Bought 9.9% for $232M on Charlie Munger's recommendation, backing the founder. Outcome: worth ~$2B by end of 2009; grew 20x+ before a full exit by 2025.",
+   "why": "Backed an extraordinary founder-engineer (Munger's conviction) and the long-term potential of batteries and electric vehicles, at a small price relative to that potential."
+  },
+  {
+   "id": 16,
+   "date": "Nov 2009",
+   "company": "BNSF Railway",
+   "answer": "BUY",
+   "guessability": "High",
+   "leak_risk": "High",
+   "prompt": "You own 22.5% of one of the two big freight railroads in the western US. You could buy the rest at $100 a share, paying partly in your own stock and using ~$22B of cash. Railroads are capital-hungry and regulated but have a big cost edge over trucks. Buy or pass?",
+   "buffett": "Bought the rest at $100/share: the US needs first-class rail to reach its economic potential; railroads have durable cost advantages. Outcome: became one of Berkshire's largest earners.",
+   "why": "A long-term bet on the US economy: rail is far more fuel-efficient than trucks and the network is irreplaceable. Fair price for a permanent asset that will need and reward heavy investment."
+  },
+  {
+   "id": 17,
+   "date": "2011",
+   "company": "IBM",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "Medium",
+   "prompt": "A century-old US IT services and computing company with slow revenue growth. It publishes five-year earnings targets ($20 a share by 2015, from $11.52 in 2010) and plans ~$50B of buybacks over five years. You could buy ~5.5% for ~$11B. Buy or pass?",
+   "buffett": "Bought ~5.5% for $10.9B, liking management's buybacks and disciplined targets; said he was 'late to the IBM party'. Outcome: sold by 2018 and said 'I was wrong... when I bought it'.",
+   "why": "Liked the management's clear five-year targets, large buybacks and dividends, and IBM's sticky relationships with corporate IT departments."
+  },
+  {
+   "id": 18,
+   "date": "Aug 2011",
+   "company": "Bank of America",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "Medium",
+   "prompt": "The largest US bank by assets. Its stock has collapsed on fears about mortgage losses and capital. It offers you $5B of 6% preferred stock plus warrants to buy 700M shares at $7.14, good for 10 years. Invest or pass?",
+   "buffett": "Invested $5B in 6% preferred plus warrants for 700M shares at $7.14: confidence in the franchise during fear. Outcome: large gain on the warrants.",
+   "why": "Confidence in the core banking franchise and the CEO during a panic; the 6% preferred gave protection and the cheap warrants gave upside."
+  },
+  {
+   "id": 19,
+   "date": "Early 2016",
+   "company": "Apple",
+   "answer": "BUY",
+   "guessability": "High",
+   "leak_risk": "High",
+   "prompt": "The world's most valuable consumer-hardware company: 23% net margins, a sticky ecosystem of devices and services, and huge buybacks. The stock trades at a low multiple on fears that its main phone product has peaked. Buy or pass?",
+   "buffett": "Bought from 2016 (first shares likely by his deputies), 3.3% for $21B by end of 2017: an extraordinary consumer franchise with buybacks. Outcome: became the largest holding; trimmed heavily in 2023-24.",
+   "why": "Saw it as a consumer-products company with an extraordinary franchise and loyal customers, priced cheaply relative to earnings, with large buybacks."
+  },
+  {
+   "id": 20,
+   "date": "Aug 2015",
+   "company": "Precision Castparts",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "Medium",
+   "prompt": "A leading maker of complex metal parts for jet engines and airframes, with high margins and long-term contracts with aircraft makers. Price ~$32B, a premium to the market price. Buy or pass?",
+   "buffett": "Bought for ~$32B. Outcome: ~$11B after-tax write-down in 2020; 'I paid too much for the company', too optimistic about normalized profit potential.",
+   "why": "A dominant supplier of essential, hard-to-make aerospace parts on long aircraft programs, run by a CEO he admired. A quality business he wanted to own permanently."
+  },
+  {
+   "id": 21,
+   "date": "July 2019",
+   "company": "Japanese trading houses (5)",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "Medium",
+   "prompt": "Five large Japanese trading conglomerates spanning energy, metals, food and industry. They trade at low earnings multiples, pay steady dividends and buy back stock. You can fund purchases with yen bonds at near-zero rates. Buy ~5% of each, or pass?",
+   "buffett": "Began buying July 4, 2019, funded mostly with yen bonds to hedge currency. Outcome: ~9% of each by end of 2023, up 61% ($8B) in dollars.",
+   "why": "Very cheap valuations, good dividends, diversified businesses similar to Berkshire, and sensible capital management. Funded with yen debt to hedge the currency."
+  },
+  {
+   "id": 22,
+   "date": "May 2020",
+   "company": "US airlines",
+   "answer": "SELL",
+   "guessability": "High",
+   "leak_risk": "High",
+   "prompt": "COVID has nearly stopped air travel. You own ~10% of each of the four biggest US airlines, mostly bought since 2016, and added a little in February. Hold, buy more, or sell everything?",
+   "buffett": "Sold everything: 'the world has changed' for airlines, recovery could take years, and he admitted the investment was a mistake. Outcome: airlines recovered later; still debated.",
+   "why": "Concluded the world had changed for airlines: demand might not recover for years, they would need heavy capital, and it was better to admit the mistake than hold on."
+  },
+  {
+   "id": 23,
+   "date": "2022",
+   "company": "Occidental Petroleum",
+   "answer": "BUY",
+   "guessability": "Medium",
+   "leak_risk": "Low-medium",
+   "prompt": "A US oil and gas producer carrying heavy debt from a 2019 acquisition; you already hold warrants from financing that deal. Oil prices are high, it is paying down debt fast, and it leads in carbon capture under a CEO you rate highly. Buy common stock to become its largest owner?",
+   "buffett": "Built a stake of 27.8% by end of 2023: liked its vast US oil and gas holdings, carbon capture and CEO Vicki Hollub; planned to hold indefinitely. Outcome: underperformed.",
+   "why": "Large, long-lived US oil and gas reserves, a CEO he rated highly, fast debt paydown, and an attractive price. Saw domestic oil as important for the country."
+  },
+  {
+   "id": 24,
+   "date": "Q3 2025",
+   "company": "Alphabet (Google)",
+   "answer": "BUY",
+   "guessability": "High",
+   "leak_risk": "Low",
+   "prompt": "The dominant global search and online-video company, also big in cloud and AI and spending heavily on AI data centers. Paid-click growth slowed to 2% early in the year, then picked up again. The stock has rallied this year. Buy a first stake or pass?",
+   "buffett": "First-ever stake (~$4.3B) disclosed in Q3 2025; he had earlier said he 'blew it' on Google. Unclear if he picked it himself. Outcome: up strongly; tripled by Abel in 2026.",
+   "why": "Dominant search franchise plus YouTube and cloud, very strong cash generation, and a reasonable valuation compared with other large tech companies."
+  }
+ ]
+}
