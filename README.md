@@ -2,7 +2,7 @@
 
 Can AI models make the same calls Warren Buffett made? This repo tests open models against 24 of his real decisions, from buying Berkshire's textile mill in 1965 to the Alphabet stake in 2025.
 
-Write-up: [TODO: link to the Substack post]
+Write-up: [Can AI invest like Buffett? I hid every clue to find out](https://benchmarkletter.substack.com/p/can-ai-invest-like-buffett-i-hid)
 
 ## What it does
 
